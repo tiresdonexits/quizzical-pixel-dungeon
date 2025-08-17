@@ -4,15 +4,15 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:8.11.1'
+        classpath 'com.android.tools.build:gradle:8.12.0'
     }
 }
 
 allprojects {
 
     ext {
-        appName = 'Shattered Pixel Dungeon'
-        appPackageName = 'com.shatteredpixel.shatteredpixeldungeon'
+        appName = 'Quizzical Pixel Dungeon'
+        appPackageName = 'com.quizzicalpixel.quizzicalpixeldungeon'
 
         appVersionCode = 861
         appVersionName = '3.2.1'
